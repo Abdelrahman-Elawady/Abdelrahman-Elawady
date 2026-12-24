@@ -1,8 +1,10 @@
-# Abdelrahman Elawady
+<img src="card.svg" width="860" alt="Abdelrahman Elawady, electrical engineering, University of Prince Mugrin, Madinah. Languages: C++, Python, MATLAB, JavaScript, Ladder logic. Boards: ESP32, Arduino, Raspberry Pi, Siemens S7-1200. Robots: ROS 2, Nav2. Design: KiCad, Fusion, AutoCAD, TIA Portal.">
 
 I study electrical engineering at the University of Prince Mugrin in Madinah, Saudi Arabia. I mostly work on electronics, embedded software and robots, and in a team I usually take the part where everything has to work together.
 
 **[Website](https://abdelrahman-elawady.vercel.app/)** &nbsp; [LinkedIn](https://www.linkedin.com/in/abdelrahmanelawady/) &nbsp; [Google Scholar](https://scholar.google.com/citations?user=uYYdWLAAAAAJ&hl=en)
+
+### My website
 
 [![My website: my name forms out of grain, turns into a robot, then the index and the About page](https://raw.githubusercontent.com/Abdelrahman-Elawady/portfolio/main/docs/preview.webp)](https://abdelrahman-elawady.vercel.app/)
 
@@ -27,7 +29,3 @@ I study electrical engineering at the University of Prince Mugrin in Madinah, Sa
 - [Polymer-based innovations in concrete](https://link.springer.com/article/10.1007/s41062-026-02528-x), Innovative Infrastructure Solutions
 - [Exploring AlUla, Saudi Arabia](https://link.springer.com/article/10.1007/s10708-025-11423-4), GeoJournal
 - Cleaning solar panels with ionic wind, presented at SusTAIN 2026
-
-### What I use
-
-C++, Python, MATLAB, JavaScript, ladder logic. ESP32, Arduino, Raspberry Pi, Siemens S7-1200. ROS 2, KiCad, Fusion, AutoCAD, TIA Portal.
